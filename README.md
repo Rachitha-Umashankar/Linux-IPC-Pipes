@@ -24,9 +24,7 @@ Testing the C Program for the desired output.
 # PROGRAM:
 
 ## C Program that illustrate communication between two process using unnamed pipes using Linux API system calls
-
 ## OUTPUT
-
 ## C Program that illustrate communication between two process using named pipes using Linux API system calls
 ```
 #include <stdlib.h>
@@ -115,7 +113,6 @@ void client() {
     close(fifo_fd);
 }
 ```
-
 ## OUTPUT:
 ## ![Screenshot 2025-04-27 182031](https://github.com/user-attachments/assets/87b4dd48-69c0-4c26-90a1-42a124b3312a)
 
